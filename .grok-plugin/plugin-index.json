@@ -327,6 +327,24 @@
         ]
       }
     },
+    "inwise-cloud": {
+      "sha": "97192fab47aa43a69ab0345b68e7881b011a5aa9",
+      "version": "0.1.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "inwise",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "inwise-workspace-memory",
+            "description": "Use authenticated Inwise workspace memory to retrieve source-linked meeting, people, project, goal, action-item, and br…"
+          }
+        ]
+      }
+    },
     "mongodb": {
       "sha": "9ea7387c7a1638604542c6efd52e5efc6a7fc393",
       "version": "1.1.0",
